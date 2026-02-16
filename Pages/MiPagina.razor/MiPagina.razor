@@ -1,0 +1,35 @@
+﻿@page "/mipagina"
+
+<div class="container mt-4">
+    <h2 class="text-primary">Registro de Recetas</h2>
+
+    @* 1. Label y 2. Textbox *@
+    <div class="mb-3">
+        <label for="nombreReceta" class="form-label">Nombre de la Receta:</label>
+        <input type="text" id="nombreReceta" class="form-control" placeholder="Ej. Tacos de Chihuahua" />
+    </div>
+
+    @* 3. Imagen *@
+    <div class="mb-3">
+        <img src="https://via.placeholder.com/200" class="img-fluid rounded" alt="Vista previa" />
+    </div>
+
+    @* 4. Tabla *@
+    <table class="table table-hover mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>Ingrediente</th>
+                <th>Cantidad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Harina</td>
+                <td>1 kg</td>
+            </tr>
+        </tbody>
+    </table>
+
+    @* 5. Botón *@
+    <button class="btn btn-success w-100">Guardar en Recetario</button>
+</div>
